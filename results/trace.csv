@@ -1,0 +1,649 @@
+id,policy,time_ms,final,transcript,candidate_action,candidate_deadline,shown_action,shown_deadline
+C01,eager,500,0,remind me to,,,,
+C01,eager,1000,0,remind me to call Ana,call ana,,call ana,
+C01,eager,1500,0,remind me to call Ana tomorrow,call ana,2026-12-19,call ana,2026-12-19
+C01,eager,2000,0,remind me to call Ana tomorrow.,call ana,2026-12-19,call ana,2026-12-19
+C01,eager,2500,0,remind me to call Ana tomorrow. I have the number.,call ana,2026-12-19,call ana,2026-12-19
+C01,eager,3000,1,remind me to call Ana tomorrow. I have the number.,call ana,2026-12-19,call ana,2026-12-19
+C01,confirm2,500,0,remind me to,,,,
+C01,confirm2,1000,0,remind me to call Ana,call ana,,,
+C01,confirm2,1500,0,remind me to call Ana tomorrow,call ana,2026-12-19,,
+C01,confirm2,2000,0,remind me to call Ana tomorrow.,call ana,2026-12-19,call ana,2026-12-19
+C01,confirm2,2500,0,remind me to call Ana tomorrow. I have the number.,call ana,2026-12-19,call ana,2026-12-19
+C01,confirm2,3000,1,remind me to call Ana tomorrow. I have the number.,call ana,2026-12-19,call ana,2026-12-19
+C01,final_only,500,0,remind me to,,,,
+C01,final_only,1000,0,remind me to call Ana,call ana,,,
+C01,final_only,1500,0,remind me to call Ana tomorrow,call ana,2026-12-19,,
+C01,final_only,2000,0,remind me to call Ana tomorrow.,call ana,2026-12-19,,
+C01,final_only,2500,0,remind me to call Ana tomorrow. I have the number.,call ana,2026-12-19,,
+C01,final_only,3000,1,remind me to call Ana tomorrow. I have the number.,call ana,2026-12-19,call ana,2026-12-19
+C02,eager,500,0,I need to,,,,
+C02,eager,1000,0,I need to send,send,,send,
+C02,eager,1500,0,I need to send the invoice,send the invoice,,send the invoice,
+C02,eager,2000,0,I need to send the invoice today,send the invoice,2026-12-18,send the invoice,2026-12-18
+C02,eager,2500,0,I need to send the invoice today.,send the invoice,2026-12-18,send the invoice,2026-12-18
+C02,eager,3000,1,I need to send the invoice today.,send the invoice,2026-12-18,send the invoice,2026-12-18
+C02,confirm2,500,0,I need to,,,,
+C02,confirm2,1000,0,I need to send,send,,,
+C02,confirm2,1500,0,I need to send the invoice,send the invoice,,,
+C02,confirm2,2000,0,I need to send the invoice today,send the invoice,2026-12-18,,
+C02,confirm2,2500,0,I need to send the invoice today.,send the invoice,2026-12-18,send the invoice,2026-12-18
+C02,confirm2,3000,1,I need to send the invoice today.,send the invoice,2026-12-18,send the invoice,2026-12-18
+C02,final_only,500,0,I need to,,,,
+C02,final_only,1000,0,I need to send,send,,,
+C02,final_only,1500,0,I need to send the invoice,send the invoice,,,
+C02,final_only,2000,0,I need to send the invoice today,send the invoice,2026-12-18,,
+C02,final_only,2500,0,I need to send the invoice today.,send the invoice,2026-12-18,,
+C02,final_only,3000,1,I need to send the invoice today.,send the invoice,2026-12-18,send the invoice,2026-12-18
+C03,eager,500,0,remember to,,,,
+C03,eager,1000,0,remember to backup,backup,,backup,
+C03,eager,1500,0,remember to backup the laptop by,backup the laptop by,,backup the laptop by,
+C03,eager,2000,0,remember to backup the laptop by Monday,backup the laptop,2026-12-21,backup the laptop,2026-12-21
+C03,eager,2500,0,remember to backup the laptop by Monday.,backup the laptop,2026-12-21,backup the laptop,2026-12-21
+C03,eager,3000,1,remember to backup the laptop by Monday.,backup the laptop,2026-12-21,backup the laptop,2026-12-21
+C03,confirm2,500,0,remember to,,,,
+C03,confirm2,1000,0,remember to backup,backup,,,
+C03,confirm2,1500,0,remember to backup the laptop by,backup the laptop by,,,
+C03,confirm2,2000,0,remember to backup the laptop by Monday,backup the laptop,2026-12-21,,
+C03,confirm2,2500,0,remember to backup the laptop by Monday.,backup the laptop,2026-12-21,backup the laptop,2026-12-21
+C03,confirm2,3000,1,remember to backup the laptop by Monday.,backup the laptop,2026-12-21,backup the laptop,2026-12-21
+C03,final_only,500,0,remember to,,,,
+C03,final_only,1000,0,remember to backup,backup,,,
+C03,final_only,1500,0,remember to backup the laptop by,backup the laptop by,,,
+C03,final_only,2000,0,remember to backup the laptop by Monday,backup the laptop,2026-12-21,,
+C03,final_only,2500,0,remember to backup the laptop by Monday.,backup the laptop,2026-12-21,,
+C03,final_only,3000,1,remember to backup the laptop by Monday.,backup the laptop,2026-12-21,backup the laptop,2026-12-21
+C04,eager,500,0,I have to,,,,
+C04,eager,1000,0,I have to book a haircut,book a haircut,,book a haircut,
+C04,eager,1500,0,I have to book a haircut.,book a haircut,,book a haircut,
+C04,eager,2000,0,I have to book a haircut. The salon is nearby.,book a haircut,,book a haircut,
+C04,eager,2500,0,I have to book a haircut. The salon is nearby.,book a haircut,,book a haircut,
+C04,eager,3000,1,I have to book a haircut. The salon is nearby.,book a haircut,,book a haircut,
+C04,confirm2,500,0,I have to,,,,
+C04,confirm2,1000,0,I have to book a haircut,book a haircut,,,
+C04,confirm2,1500,0,I have to book a haircut.,book a haircut,,book a haircut,
+C04,confirm2,2000,0,I have to book a haircut. The salon is nearby.,book a haircut,,book a haircut,
+C04,confirm2,2500,0,I have to book a haircut. The salon is nearby.,book a haircut,,book a haircut,
+C04,confirm2,3000,1,I have to book a haircut. The salon is nearby.,book a haircut,,book a haircut,
+C04,final_only,500,0,I have to,,,,
+C04,final_only,1000,0,I have to book a haircut,book a haircut,,,
+C04,final_only,1500,0,I have to book a haircut.,book a haircut,,,
+C04,final_only,2000,0,I have to book a haircut. The salon is nearby.,book a haircut,,,
+C04,final_only,2500,0,I have to book a haircut. The salon is nearby.,book a haircut,,,
+C04,final_only,3000,1,I have to book a haircut. The salon is nearby.,book a haircut,,book a haircut,
+C05,eager,500,0,remind me,,,,
+C05,eager,1000,0,remind me to submit,submit,,submit,
+C05,eager,1500,0,remind me to submit the draft,submit the draft,,submit the draft,
+C05,eager,2000,0,remind me to submit the draft in two days,submit the draft,2026-12-20,submit the draft,2026-12-20
+C05,eager,2500,0,remind me to submit the draft in two days.,submit the draft,2026-12-20,submit the draft,2026-12-20
+C05,eager,3000,1,remind me to submit the draft in two days.,submit the draft,2026-12-20,submit the draft,2026-12-20
+C05,confirm2,500,0,remind me,,,,
+C05,confirm2,1000,0,remind me to submit,submit,,,
+C05,confirm2,1500,0,remind me to submit the draft,submit the draft,,,
+C05,confirm2,2000,0,remind me to submit the draft in two days,submit the draft,2026-12-20,,
+C05,confirm2,2500,0,remind me to submit the draft in two days.,submit the draft,2026-12-20,submit the draft,2026-12-20
+C05,confirm2,3000,1,remind me to submit the draft in two days.,submit the draft,2026-12-20,submit the draft,2026-12-20
+C05,final_only,500,0,remind me,,,,
+C05,final_only,1000,0,remind me to submit,submit,,,
+C05,final_only,1500,0,remind me to submit the draft,submit the draft,,,
+C05,final_only,2000,0,remind me to submit the draft in two days,submit the draft,2026-12-20,,
+C05,final_only,2500,0,remind me to submit the draft in two days.,submit the draft,2026-12-20,,
+C05,final_only,3000,1,remind me to submit the draft in two days.,submit the draft,2026-12-20,submit the draft,2026-12-20
+C06,eager,500,0,I need to,,,,
+C06,eager,1000,0,I need to return the keys,return the keys,,return the keys,
+C06,eager,1500,0,I need to return the keys by next Friday,return the keys,2026-12-25,return the keys,2026-12-25
+C06,eager,2000,0,I need to return the keys by next Friday.,return the keys,2026-12-25,return the keys,2026-12-25
+C06,eager,2500,0,I need to return the keys by next Friday. The office is open.,return the keys,2026-12-25,return the keys,2026-12-25
+C06,eager,3000,1,I need to return the keys by next Friday. The office is open.,return the keys,2026-12-25,return the keys,2026-12-25
+C06,confirm2,500,0,I need to,,,,
+C06,confirm2,1000,0,I need to return the keys,return the keys,,,
+C06,confirm2,1500,0,I need to return the keys by next Friday,return the keys,2026-12-25,,
+C06,confirm2,2000,0,I need to return the keys by next Friday.,return the keys,2026-12-25,return the keys,2026-12-25
+C06,confirm2,2500,0,I need to return the keys by next Friday. The office is open.,return the keys,2026-12-25,return the keys,2026-12-25
+C06,confirm2,3000,1,I need to return the keys by next Friday. The office is open.,return the keys,2026-12-25,return the keys,2026-12-25
+C06,final_only,500,0,I need to,,,,
+C06,final_only,1000,0,I need to return the keys,return the keys,,,
+C06,final_only,1500,0,I need to return the keys by next Friday,return the keys,2026-12-25,,
+C06,final_only,2000,0,I need to return the keys by next Friday.,return the keys,2026-12-25,,
+C06,final_only,2500,0,I need to return the keys by next Friday. The office is open.,return the keys,2026-12-25,,
+C06,final_only,3000,1,I need to return the keys by next Friday. The office is open.,return the keys,2026-12-25,return the keys,2026-12-25
+R01,eager,500,0,remind me to,,,,
+R01,eager,1000,0,remind me to call Mira tomorrow,call mira,2026-12-19,call mira,2026-12-19
+R01,eager,1500,0,remind me to call Mara tomorrow,call mara,2026-12-19,call mara,2026-12-19
+R01,eager,2000,0,remind me to call Mara tomorrow.,call mara,2026-12-19,call mara,2026-12-19
+R01,eager,2500,0,remind me to call Mara tomorrow.,call mara,2026-12-19,call mara,2026-12-19
+R01,eager,3000,1,remind me to call Mara tomorrow.,call mara,2026-12-19,call mara,2026-12-19
+R01,confirm2,500,0,remind me to,,,,
+R01,confirm2,1000,0,remind me to call Mira tomorrow,call mira,2026-12-19,,
+R01,confirm2,1500,0,remind me to call Mara tomorrow,call mara,2026-12-19,,
+R01,confirm2,2000,0,remind me to call Mara tomorrow.,call mara,2026-12-19,call mara,2026-12-19
+R01,confirm2,2500,0,remind me to call Mara tomorrow.,call mara,2026-12-19,call mara,2026-12-19
+R01,confirm2,3000,1,remind me to call Mara tomorrow.,call mara,2026-12-19,call mara,2026-12-19
+R01,final_only,500,0,remind me to,,,,
+R01,final_only,1000,0,remind me to call Mira tomorrow,call mira,2026-12-19,,
+R01,final_only,1500,0,remind me to call Mara tomorrow,call mara,2026-12-19,,
+R01,final_only,2000,0,remind me to call Mara tomorrow.,call mara,2026-12-19,,
+R01,final_only,2500,0,remind me to call Mara tomorrow.,call mara,2026-12-19,,
+R01,final_only,3000,1,remind me to call Mara tomorrow.,call mara,2026-12-19,call mara,2026-12-19
+R02,eager,500,0,I need to,,,,
+R02,eager,1000,0,I need to pay the rent by,pay the rent by,,pay the rent by,
+R02,eager,1500,0,I need to pay the rent by Sunday,pay the rent,2026-12-20,pay the rent,2026-12-20
+R02,eager,2000,0,I need to pay the rent by Monday,pay the rent,2026-12-21,pay the rent,2026-12-21
+R02,eager,2500,0,I need to pay the rent by Monday.,pay the rent,2026-12-21,pay the rent,2026-12-21
+R02,eager,3000,1,I need to pay the rent by Monday.,pay the rent,2026-12-21,pay the rent,2026-12-21
+R02,confirm2,500,0,I need to,,,,
+R02,confirm2,1000,0,I need to pay the rent by,pay the rent by,,,
+R02,confirm2,1500,0,I need to pay the rent by Sunday,pay the rent,2026-12-20,,
+R02,confirm2,2000,0,I need to pay the rent by Monday,pay the rent,2026-12-21,,
+R02,confirm2,2500,0,I need to pay the rent by Monday.,pay the rent,2026-12-21,pay the rent,2026-12-21
+R02,confirm2,3000,1,I need to pay the rent by Monday.,pay the rent,2026-12-21,pay the rent,2026-12-21
+R02,final_only,500,0,I need to,,,,
+R02,final_only,1000,0,I need to pay the rent by,pay the rent by,,,
+R02,final_only,1500,0,I need to pay the rent by Sunday,pay the rent,2026-12-20,,
+R02,final_only,2000,0,I need to pay the rent by Monday,pay the rent,2026-12-21,,
+R02,final_only,2500,0,I need to pay the rent by Monday.,pay the rent,2026-12-21,,
+R02,final_only,3000,1,I need to pay the rent by Monday.,pay the rent,2026-12-21,pay the rent,2026-12-21
+R03,eager,500,0,remember to,,,,
+R03,eager,1000,0,remember to text Dan today,text dan,2026-12-18,text dan,2026-12-18
+R03,eager,1500,0,remember to test Dan today,test dan,2026-12-18,test dan,2026-12-18
+R03,eager,2000,0,remember to text Dan today,text dan,2026-12-18,text dan,2026-12-18
+R03,eager,2500,0,remember to text Dan today.,text dan,2026-12-18,text dan,2026-12-18
+R03,eager,3000,1,remember to text Dan today.,text dan,2026-12-18,text dan,2026-12-18
+R03,confirm2,500,0,remember to,,,,
+R03,confirm2,1000,0,remember to text Dan today,text dan,2026-12-18,,
+R03,confirm2,1500,0,remember to test Dan today,test dan,2026-12-18,,
+R03,confirm2,2000,0,remember to text Dan today,text dan,2026-12-18,,
+R03,confirm2,2500,0,remember to text Dan today.,text dan,2026-12-18,text dan,2026-12-18
+R03,confirm2,3000,1,remember to text Dan today.,text dan,2026-12-18,text dan,2026-12-18
+R03,final_only,500,0,remember to,,,,
+R03,final_only,1000,0,remember to text Dan today,text dan,2026-12-18,,
+R03,final_only,1500,0,remember to test Dan today,test dan,2026-12-18,,
+R03,final_only,2000,0,remember to text Dan today,text dan,2026-12-18,,
+R03,final_only,2500,0,remember to text Dan today.,text dan,2026-12-18,,
+R03,final_only,3000,1,remember to text Dan today.,text dan,2026-12-18,text dan,2026-12-18
+R04,eager,500,0,I have to,,,,
+R04,eager,1000,0,I have to order the basil tomorrow,order the basil,2026-12-19,order the basil,2026-12-19
+R04,eager,1500,0,I have to water the basil tomorrow,water the basil,2026-12-19,water the basil,2026-12-19
+R04,eager,2000,0,I have to water the basil tomorrow.,water the basil,2026-12-19,water the basil,2026-12-19
+R04,eager,2500,0,I have to water the basil tomorrow. The pot is dry.,water the basil,2026-12-19,water the basil,2026-12-19
+R04,eager,3000,1,I have to water the basil tomorrow. The pot is dry.,water the basil,2026-12-19,water the basil,2026-12-19
+R04,confirm2,500,0,I have to,,,,
+R04,confirm2,1000,0,I have to order the basil tomorrow,order the basil,2026-12-19,,
+R04,confirm2,1500,0,I have to water the basil tomorrow,water the basil,2026-12-19,,
+R04,confirm2,2000,0,I have to water the basil tomorrow.,water the basil,2026-12-19,water the basil,2026-12-19
+R04,confirm2,2500,0,I have to water the basil tomorrow. The pot is dry.,water the basil,2026-12-19,water the basil,2026-12-19
+R04,confirm2,3000,1,I have to water the basil tomorrow. The pot is dry.,water the basil,2026-12-19,water the basil,2026-12-19
+R04,final_only,500,0,I have to,,,,
+R04,final_only,1000,0,I have to order the basil tomorrow,order the basil,2026-12-19,,
+R04,final_only,1500,0,I have to water the basil tomorrow,water the basil,2026-12-19,,
+R04,final_only,2000,0,I have to water the basil tomorrow.,water the basil,2026-12-19,,
+R04,final_only,2500,0,I have to water the basil tomorrow. The pot is dry.,water the basil,2026-12-19,,
+R04,final_only,3000,1,I have to water the basil tomorrow. The pot is dry.,water the basil,2026-12-19,water the basil,2026-12-19
+R05,eager,500,0,remind me to,,,,
+R05,eager,1000,0,remind me to cancel the booking in two days,cancel the booking,2026-12-20,cancel the booking,2026-12-20
+R05,eager,1500,0,remind me to cancel the booking in three days,cancel the booking,2026-12-21,cancel the booking,2026-12-21
+R05,eager,2000,0,remind me to cancel the booking in two days,cancel the booking,2026-12-20,cancel the booking,2026-12-20
+R05,eager,2500,0,remind me to cancel the booking in two days.,cancel the booking,2026-12-20,cancel the booking,2026-12-20
+R05,eager,3000,1,remind me to cancel the booking in two days.,cancel the booking,2026-12-20,cancel the booking,2026-12-20
+R05,confirm2,500,0,remind me to,,,,
+R05,confirm2,1000,0,remind me to cancel the booking in two days,cancel the booking,2026-12-20,,
+R05,confirm2,1500,0,remind me to cancel the booking in three days,cancel the booking,2026-12-21,,
+R05,confirm2,2000,0,remind me to cancel the booking in two days,cancel the booking,2026-12-20,,
+R05,confirm2,2500,0,remind me to cancel the booking in two days.,cancel the booking,2026-12-20,cancel the booking,2026-12-20
+R05,confirm2,3000,1,remind me to cancel the booking in two days.,cancel the booking,2026-12-20,cancel the booking,2026-12-20
+R05,final_only,500,0,remind me to,,,,
+R05,final_only,1000,0,remind me to cancel the booking in two days,cancel the booking,2026-12-20,,
+R05,final_only,1500,0,remind me to cancel the booking in three days,cancel the booking,2026-12-21,,
+R05,final_only,2000,0,remind me to cancel the booking in two days,cancel the booking,2026-12-20,,
+R05,final_only,2500,0,remind me to cancel the booking in two days.,cancel the booking,2026-12-20,,
+R05,final_only,3000,1,remind me to cancel the booking in two days.,cancel the booking,2026-12-20,cancel the booking,2026-12-20
+R06,eager,500,0,I need to,,,,
+R06,eager,1000,0,I need to pick up the parcel today,pick up the parcel,2026-12-18,pick up the parcel,2026-12-18
+R06,eager,1500,0,I need to pick up the parcel,pick up the parcel,,pick up the parcel,
+R06,eager,2000,0,I need to pick up the parcel tomorrow,pick up the parcel,2026-12-19,pick up the parcel,2026-12-19
+R06,eager,2500,0,I need to pick up the parcel tomorrow.,pick up the parcel,2026-12-19,pick up the parcel,2026-12-19
+R06,eager,3000,1,I need to pick up the parcel tomorrow.,pick up the parcel,2026-12-19,pick up the parcel,2026-12-19
+R06,confirm2,500,0,I need to,,,,
+R06,confirm2,1000,0,I need to pick up the parcel today,pick up the parcel,2026-12-18,,
+R06,confirm2,1500,0,I need to pick up the parcel,pick up the parcel,,,
+R06,confirm2,2000,0,I need to pick up the parcel tomorrow,pick up the parcel,2026-12-19,,
+R06,confirm2,2500,0,I need to pick up the parcel tomorrow.,pick up the parcel,2026-12-19,pick up the parcel,2026-12-19
+R06,confirm2,3000,1,I need to pick up the parcel tomorrow.,pick up the parcel,2026-12-19,pick up the parcel,2026-12-19
+R06,final_only,500,0,I need to,,,,
+R06,final_only,1000,0,I need to pick up the parcel today,pick up the parcel,2026-12-18,,
+R06,final_only,1500,0,I need to pick up the parcel,pick up the parcel,,,
+R06,final_only,2000,0,I need to pick up the parcel tomorrow,pick up the parcel,2026-12-19,,
+R06,final_only,2500,0,I need to pick up the parcel tomorrow.,pick up the parcel,2026-12-19,,
+R06,final_only,3000,1,I need to pick up the parcel tomorrow.,pick up the parcel,2026-12-19,pick up the parcel,2026-12-19
+P01,eager,500,0,remind me to,,,,
+P01,eager,1000,0,remind me to email the tutor by Thursday,email the tutor,2026-12-24,email the tutor,2026-12-24
+P01,eager,1500,0,remind me to email the tutor by Thursday,email the tutor,2026-12-24,email the tutor,2026-12-24
+P01,eager,2000,0,remind me to email the tutor by Tuesday,email the tutor,2026-12-22,email the tutor,2026-12-22
+P01,eager,2500,0,remind me to email the tutor by Tuesday.,email the tutor,2026-12-22,email the tutor,2026-12-22
+P01,eager,3000,1,remind me to email the tutor by Tuesday.,email the tutor,2026-12-22,email the tutor,2026-12-22
+P01,confirm2,500,0,remind me to,,,,
+P01,confirm2,1000,0,remind me to email the tutor by Thursday,email the tutor,2026-12-24,,
+P01,confirm2,1500,0,remind me to email the tutor by Thursday,email the tutor,2026-12-24,email the tutor,2026-12-24
+P01,confirm2,2000,0,remind me to email the tutor by Tuesday,email the tutor,2026-12-22,email the tutor,2026-12-24
+P01,confirm2,2500,0,remind me to email the tutor by Tuesday.,email the tutor,2026-12-22,email the tutor,2026-12-22
+P01,confirm2,3000,1,remind me to email the tutor by Tuesday.,email the tutor,2026-12-22,email the tutor,2026-12-22
+P01,final_only,500,0,remind me to,,,,
+P01,final_only,1000,0,remind me to email the tutor by Thursday,email the tutor,2026-12-24,,
+P01,final_only,1500,0,remind me to email the tutor by Thursday,email the tutor,2026-12-24,,
+P01,final_only,2000,0,remind me to email the tutor by Tuesday,email the tutor,2026-12-22,,
+P01,final_only,2500,0,remind me to email the tutor by Tuesday.,email the tutor,2026-12-22,,
+P01,final_only,3000,1,remind me to email the tutor by Tuesday.,email the tutor,2026-12-22,email the tutor,2026-12-22
+P02,eager,500,0,I need to,,,,
+P02,eager,1000,0,I need to call Logan tomorrow,call logan,2026-12-19,call logan,2026-12-19
+P02,eager,1500,0,I need to call Logan tomorrow,call logan,2026-12-19,call logan,2026-12-19
+P02,eager,2000,0,I need to call Bogdan tomorrow,call bogdan,2026-12-19,call bogdan,2026-12-19
+P02,eager,2500,0,I need to call Bogdan tomorrow.,call bogdan,2026-12-19,call bogdan,2026-12-19
+P02,eager,3000,1,I need to call Bogdan tomorrow.,call bogdan,2026-12-19,call bogdan,2026-12-19
+P02,confirm2,500,0,I need to,,,,
+P02,confirm2,1000,0,I need to call Logan tomorrow,call logan,2026-12-19,,
+P02,confirm2,1500,0,I need to call Logan tomorrow,call logan,2026-12-19,call logan,2026-12-19
+P02,confirm2,2000,0,I need to call Bogdan tomorrow,call bogdan,2026-12-19,call logan,2026-12-19
+P02,confirm2,2500,0,I need to call Bogdan tomorrow.,call bogdan,2026-12-19,call bogdan,2026-12-19
+P02,confirm2,3000,1,I need to call Bogdan tomorrow.,call bogdan,2026-12-19,call bogdan,2026-12-19
+P02,final_only,500,0,I need to,,,,
+P02,final_only,1000,0,I need to call Logan tomorrow,call logan,2026-12-19,,
+P02,final_only,1500,0,I need to call Logan tomorrow,call logan,2026-12-19,,
+P02,final_only,2000,0,I need to call Bogdan tomorrow,call bogdan,2026-12-19,,
+P02,final_only,2500,0,I need to call Bogdan tomorrow.,call bogdan,2026-12-19,,
+P02,final_only,3000,1,I need to call Bogdan tomorrow.,call bogdan,2026-12-19,call bogdan,2026-12-19
+P03,eager,500,0,remember to,,,,
+P03,eager,1000,0,remember to bring the charger tomorrow,bring the charger,2026-12-19,bring the charger,2026-12-19
+P03,eager,1500,0,remember to bring the charger tomorrow,bring the charger,2026-12-19,bring the charger,2026-12-19
+P03,eager,2000,0,remember to bring the charger tomorrow,bring the charger,2026-12-19,bring the charger,2026-12-19
+P03,eager,2500,0,remember to bring the charger today,bring the charger,2026-12-18,bring the charger,2026-12-18
+P03,eager,3000,1,remember to bring the charger today.,bring the charger,2026-12-18,bring the charger,2026-12-18
+P03,confirm2,500,0,remember to,,,,
+P03,confirm2,1000,0,remember to bring the charger tomorrow,bring the charger,2026-12-19,,
+P03,confirm2,1500,0,remember to bring the charger tomorrow,bring the charger,2026-12-19,bring the charger,2026-12-19
+P03,confirm2,2000,0,remember to bring the charger tomorrow,bring the charger,2026-12-19,bring the charger,2026-12-19
+P03,confirm2,2500,0,remember to bring the charger today,bring the charger,2026-12-18,bring the charger,2026-12-19
+P03,confirm2,3000,1,remember to bring the charger today.,bring the charger,2026-12-18,bring the charger,2026-12-18
+P03,final_only,500,0,remember to,,,,
+P03,final_only,1000,0,remember to bring the charger tomorrow,bring the charger,2026-12-19,,
+P03,final_only,1500,0,remember to bring the charger tomorrow,bring the charger,2026-12-19,,
+P03,final_only,2000,0,remember to bring the charger tomorrow,bring the charger,2026-12-19,,
+P03,final_only,2500,0,remember to bring the charger today,bring the charger,2026-12-18,,
+P03,final_only,3000,1,remember to bring the charger today.,bring the charger,2026-12-18,bring the charger,2026-12-18
+P04,eager,500,0,I have to,,,,
+P04,eager,1000,0,I have to paint the forms,paint the forms,,paint the forms,
+P04,eager,1500,0,I have to paint the forms,paint the forms,,paint the forms,
+P04,eager,2000,0,I have to print the forms,print the forms,,print the forms,
+P04,eager,2500,0,I have to print the forms.,print the forms,,print the forms,
+P04,eager,3000,1,I have to print the forms.,print the forms,,print the forms,
+P04,confirm2,500,0,I have to,,,,
+P04,confirm2,1000,0,I have to paint the forms,paint the forms,,,
+P04,confirm2,1500,0,I have to paint the forms,paint the forms,,paint the forms,
+P04,confirm2,2000,0,I have to print the forms,print the forms,,paint the forms,
+P04,confirm2,2500,0,I have to print the forms.,print the forms,,print the forms,
+P04,confirm2,3000,1,I have to print the forms.,print the forms,,print the forms,
+P04,final_only,500,0,I have to,,,,
+P04,final_only,1000,0,I have to paint the forms,paint the forms,,,
+P04,final_only,1500,0,I have to paint the forms,paint the forms,,,
+P04,final_only,2000,0,I have to print the forms,print the forms,,,
+P04,final_only,2500,0,I have to print the forms.,print the forms,,,
+P04,final_only,3000,1,I have to print the forms.,print the forms,,print the forms,
+P05,eager,500,0,remind me to,,,,
+P05,eager,1000,0,remind me to send the notes today,send the notes,2026-12-18,send the notes,2026-12-18
+P05,eager,1500,0,remind me to send the notes today,send the notes,2026-12-18,send the notes,2026-12-18
+P05,eager,2000,0,remind me to send the notes tomorrow,send the notes,2026-12-19,send the notes,2026-12-19
+P05,eager,2500,0,remind me to send the notes tomorrow.,send the notes,2026-12-19,send the notes,2026-12-19
+P05,eager,3000,1,remind me to send the notes tomorrow.,send the notes,2026-12-19,send the notes,2026-12-19
+P05,confirm2,500,0,remind me to,,,,
+P05,confirm2,1000,0,remind me to send the notes today,send the notes,2026-12-18,,
+P05,confirm2,1500,0,remind me to send the notes today,send the notes,2026-12-18,send the notes,2026-12-18
+P05,confirm2,2000,0,remind me to send the notes tomorrow,send the notes,2026-12-19,send the notes,2026-12-18
+P05,confirm2,2500,0,remind me to send the notes tomorrow.,send the notes,2026-12-19,send the notes,2026-12-19
+P05,confirm2,3000,1,remind me to send the notes tomorrow.,send the notes,2026-12-19,send the notes,2026-12-19
+P05,final_only,500,0,remind me to,,,,
+P05,final_only,1000,0,remind me to send the notes today,send the notes,2026-12-18,,
+P05,final_only,1500,0,remind me to send the notes today,send the notes,2026-12-18,,
+P05,final_only,2000,0,remind me to send the notes tomorrow,send the notes,2026-12-19,,
+P05,final_only,2500,0,remind me to send the notes tomorrow.,send the notes,2026-12-19,,
+P05,final_only,3000,1,remind me to send the notes tomorrow.,send the notes,2026-12-19,send the notes,2026-12-19
+P06,eager,500,0,I need to,,,,
+P06,eager,1000,0,I need to update the calculator in two days,update the calculator,2026-12-20,update the calculator,2026-12-20
+P06,eager,1500,0,I need to update the calculator in two days,update the calculator,2026-12-20,update the calculator,2026-12-20
+P06,eager,2000,0,I need to update the calculator in two days,update the calculator,2026-12-20,update the calculator,2026-12-20
+P06,eager,2500,0,I need to update the calendar in two days,update the calendar,2026-12-20,update the calendar,2026-12-20
+P06,eager,3000,1,I need to update the calendar in two days.,update the calendar,2026-12-20,update the calendar,2026-12-20
+P06,confirm2,500,0,I need to,,,,
+P06,confirm2,1000,0,I need to update the calculator in two days,update the calculator,2026-12-20,,
+P06,confirm2,1500,0,I need to update the calculator in two days,update the calculator,2026-12-20,update the calculator,2026-12-20
+P06,confirm2,2000,0,I need to update the calculator in two days,update the calculator,2026-12-20,update the calculator,2026-12-20
+P06,confirm2,2500,0,I need to update the calendar in two days,update the calendar,2026-12-20,update the calculator,2026-12-20
+P06,confirm2,3000,1,I need to update the calendar in two days.,update the calendar,2026-12-20,update the calendar,2026-12-20
+P06,final_only,500,0,I need to,,,,
+P06,final_only,1000,0,I need to update the calculator in two days,update the calculator,2026-12-20,,
+P06,final_only,1500,0,I need to update the calculator in two days,update the calculator,2026-12-20,,
+P06,final_only,2000,0,I need to update the calculator in two days,update the calculator,2026-12-20,,
+P06,final_only,2500,0,I need to update the calendar in two days,update the calendar,2026-12-20,,
+P06,final_only,3000,1,I need to update the calendar in two days.,update the calendar,2026-12-20,update the calendar,2026-12-20
+L01,eager,500,0,So,,,,
+L01,eager,1000,0,So about,,,,
+L01,eager,1500,0,So about the car,,,,
+L01,eager,2000,0,So about the car. I need,,,,
+L01,eager,2500,0,So about the car. I need to,,,,
+L01,eager,3000,1,So about the car. I need to pay for parking today.,pay for parking,2026-12-18,pay for parking,2026-12-18
+L01,confirm2,500,0,So,,,,
+L01,confirm2,1000,0,So about,,,,
+L01,confirm2,1500,0,So about the car,,,,
+L01,confirm2,2000,0,So about the car. I need,,,,
+L01,confirm2,2500,0,So about the car. I need to,,,,
+L01,confirm2,3000,1,So about the car. I need to pay for parking today.,pay for parking,2026-12-18,pay for parking,2026-12-18
+L01,final_only,500,0,So,,,,
+L01,final_only,1000,0,So about,,,,
+L01,final_only,1500,0,So about the car,,,,
+L01,final_only,2000,0,So about the car. I need,,,,
+L01,final_only,2500,0,So about the car. I need to,,,,
+L01,final_only,3000,1,So about the car. I need to pay for parking today.,pay for parking,2026-12-18,pay for parking,2026-12-18
+L02,eager,500,0,The train,,,,
+L02,eager,1000,0,The train is full,,,,
+L02,eager,1500,0,The train is full. Remember,,,,
+L02,eager,2000,0,The train is full. Remember to,,,,
+L02,eager,2500,0,The train is full. Remember to book a train,book a train,,book a train,
+L02,eager,3000,1,The train is full. Remember to book a train by Monday.,book a train,2026-12-21,book a train,2026-12-21
+L02,confirm2,500,0,The train,,,,
+L02,confirm2,1000,0,The train is full,,,,
+L02,confirm2,1500,0,The train is full. Remember,,,,
+L02,confirm2,2000,0,The train is full. Remember to,,,,
+L02,confirm2,2500,0,The train is full. Remember to book a train,book a train,,,
+L02,confirm2,3000,1,The train is full. Remember to book a train by Monday.,book a train,2026-12-21,book a train,2026-12-21
+L02,final_only,500,0,The train,,,,
+L02,final_only,1000,0,The train is full,,,,
+L02,final_only,1500,0,The train is full. Remember,,,,
+L02,final_only,2000,0,The train is full. Remember to,,,,
+L02,final_only,2500,0,The train is full. Remember to book a train,book a train,,,
+L02,final_only,3000,1,The train is full. Remember to book a train by Monday.,book a train,2026-12-21,book a train,2026-12-21
+L03,eager,500,0,The class,,,,
+L03,eager,1000,0,The class moved,,,,
+L03,eager,1500,0,The class moved. I have,,,,
+L03,eager,2000,0,The class moved. I have to,,,,
+L03,eager,2500,0,The class moved. I have to check the timetable,check the timetable,,check the timetable,
+L03,eager,3000,1,The class moved. I have to check the timetable.,check the timetable,,check the timetable,
+L03,confirm2,500,0,The class,,,,
+L03,confirm2,1000,0,The class moved,,,,
+L03,confirm2,1500,0,The class moved. I have,,,,
+L03,confirm2,2000,0,The class moved. I have to,,,,
+L03,confirm2,2500,0,The class moved. I have to check the timetable,check the timetable,,,
+L03,confirm2,3000,1,The class moved. I have to check the timetable.,check the timetable,,check the timetable,
+L03,final_only,500,0,The class,,,,
+L03,final_only,1000,0,The class moved,,,,
+L03,final_only,1500,0,The class moved. I have,,,,
+L03,final_only,2000,0,The class moved. I have to,,,,
+L03,final_only,2500,0,The class moved. I have to check the timetable,check the timetable,,,
+L03,final_only,3000,1,The class moved. I have to check the timetable.,check the timetable,,check the timetable,
+L04,eager,500,0,Her message,,,,
+L04,eager,1000,0,Her message came,,,,
+L04,eager,1500,0,Her message came in. Remind,,,,
+L04,eager,2000,0,Her message came in. Remind me to,,,,
+L04,eager,2500,0,Her message came in. Remind me to send,send,,send,
+L04,eager,3000,1,Her message came in. Remind me to send a reply tomorrow.,send a reply,2026-12-19,send a reply,2026-12-19
+L04,confirm2,500,0,Her message,,,,
+L04,confirm2,1000,0,Her message came,,,,
+L04,confirm2,1500,0,Her message came in. Remind,,,,
+L04,confirm2,2000,0,Her message came in. Remind me to,,,,
+L04,confirm2,2500,0,Her message came in. Remind me to send,send,,,
+L04,confirm2,3000,1,Her message came in. Remind me to send a reply tomorrow.,send a reply,2026-12-19,send a reply,2026-12-19
+L04,final_only,500,0,Her message,,,,
+L04,final_only,1000,0,Her message came,,,,
+L04,final_only,1500,0,Her message came in. Remind,,,,
+L04,final_only,2000,0,Her message came in. Remind me to,,,,
+L04,final_only,2500,0,Her message came in. Remind me to send,send,,,
+L04,final_only,3000,1,Her message came in. Remind me to send a reply tomorrow.,send a reply,2026-12-19,send a reply,2026-12-19
+L05,eager,500,0,That bag,,,,
+L05,eager,1000,0,That bag looks,,,,
+L05,eager,1500,0,That bag looks full. Remember,,,,
+L05,eager,2000,0,That bag looks full. Remember to,,,,
+L05,eager,2500,0,That bag looks full. Remember to pack the adapter today,pack the adapter,2026-12-18,pack the adapter,2026-12-18
+L05,eager,3000,1,That bag looks full. Remember to pack the adapter today.,pack the adapter,2026-12-18,pack the adapter,2026-12-18
+L05,confirm2,500,0,That bag,,,,
+L05,confirm2,1000,0,That bag looks,,,,
+L05,confirm2,1500,0,That bag looks full. Remember,,,,
+L05,confirm2,2000,0,That bag looks full. Remember to,,,,
+L05,confirm2,2500,0,That bag looks full. Remember to pack the adapter today,pack the adapter,2026-12-18,,
+L05,confirm2,3000,1,That bag looks full. Remember to pack the adapter today.,pack the adapter,2026-12-18,pack the adapter,2026-12-18
+L05,final_only,500,0,That bag,,,,
+L05,final_only,1000,0,That bag looks,,,,
+L05,final_only,1500,0,That bag looks full. Remember,,,,
+L05,final_only,2000,0,That bag looks full. Remember to,,,,
+L05,final_only,2500,0,That bag looks full. Remember to pack the adapter today,pack the adapter,2026-12-18,,
+L05,final_only,3000,1,That bag looks full. Remember to pack the adapter today.,pack the adapter,2026-12-18,pack the adapter,2026-12-18
+L06,eager,500,0,The pass,,,,
+L06,eager,1000,0,The pass ends,,,,
+L06,eager,1500,0,The pass ends soon. I,,,,
+L06,eager,2000,0,The pass ends soon. I have,,,,
+L06,eager,2500,0,The pass ends soon. I have to renew the pass by,renew the pass by,,renew the pass by,
+L06,eager,3000,1,The pass ends soon. I have to renew the pass by Wednesday.,renew the pass,2026-12-23,renew the pass,2026-12-23
+L06,confirm2,500,0,The pass,,,,
+L06,confirm2,1000,0,The pass ends,,,,
+L06,confirm2,1500,0,The pass ends soon. I,,,,
+L06,confirm2,2000,0,The pass ends soon. I have,,,,
+L06,confirm2,2500,0,The pass ends soon. I have to renew the pass by,renew the pass by,,,
+L06,confirm2,3000,1,The pass ends soon. I have to renew the pass by Wednesday.,renew the pass,2026-12-23,renew the pass,2026-12-23
+L06,final_only,500,0,The pass,,,,
+L06,final_only,1000,0,The pass ends,,,,
+L06,final_only,1500,0,The pass ends soon. I,,,,
+L06,final_only,2000,0,The pass ends soon. I have,,,,
+L06,final_only,2500,0,The pass ends soon. I have to renew the pass by,renew the pass by,,,
+L06,final_only,3000,1,The pass ends soon. I have to renew the pass by Wednesday.,renew the pass,2026-12-23,renew the pass,2026-12-23
+N01,eager,500,0,I went,,,,
+N01,eager,1000,0,I went to,,,,
+N01,eager,1500,0,I went to the library,,,,
+N01,eager,2000,0,I went to the library yesterday,,,,
+N01,eager,2500,0,I went to the library yesterday.,,,,
+N01,eager,3000,1,I went to the library yesterday.,,,,
+N01,confirm2,500,0,I went,,,,
+N01,confirm2,1000,0,I went to,,,,
+N01,confirm2,1500,0,I went to the library,,,,
+N01,confirm2,2000,0,I went to the library yesterday,,,,
+N01,confirm2,2500,0,I went to the library yesterday.,,,,
+N01,confirm2,3000,1,I went to the library yesterday.,,,,
+N01,final_only,500,0,I went,,,,
+N01,final_only,1000,0,I went to,,,,
+N01,final_only,1500,0,I went to the library,,,,
+N01,final_only,2000,0,I went to the library yesterday,,,,
+N01,final_only,2500,0,I went to the library yesterday.,,,,
+N01,final_only,3000,1,I went to the library yesterday.,,,,
+N02,eager,500,0,I need,,,,
+N02,eager,1000,0,I need to call,call,,call,
+N02,eager,1500,0,I needed to call Ana,,,,
+N02,eager,2000,0,I needed to call Ana yesterday,,,,
+N02,eager,2500,0,I needed to call Ana yesterday.,,,,
+N02,eager,3000,1,I needed to call Ana yesterday.,,,,
+N02,confirm2,500,0,I need,,,,
+N02,confirm2,1000,0,I need to call,call,,,
+N02,confirm2,1500,0,I needed to call Ana,,,,
+N02,confirm2,2000,0,I needed to call Ana yesterday,,,,
+N02,confirm2,2500,0,I needed to call Ana yesterday.,,,,
+N02,confirm2,3000,1,I needed to call Ana yesterday.,,,,
+N02,final_only,500,0,I need,,,,
+N02,final_only,1000,0,I need to call,call,,,
+N02,final_only,1500,0,I needed to call Ana,,,,
+N02,final_only,2000,0,I needed to call Ana yesterday,,,,
+N02,final_only,2500,0,I needed to call Ana yesterday.,,,,
+N02,final_only,3000,1,I needed to call Ana yesterday.,,,,
+N03,eager,500,0,Remind me,,,,
+N03,eager,1000,0,Remind me to pay the rent,pay the rent,,pay the rent,
+N03,eager,1500,0,Remind me to pay the rent,pay the rent,,pay the rent,
+N03,eager,2000,0,It reminded me of rent,,,,
+N03,eager,2500,0,It reminded me of rent.,,,,
+N03,eager,3000,1,It reminded me of rent.,,,,
+N03,confirm2,500,0,Remind me,,,,
+N03,confirm2,1000,0,Remind me to pay the rent,pay the rent,,,
+N03,confirm2,1500,0,Remind me to pay the rent,pay the rent,,pay the rent,
+N03,confirm2,2000,0,It reminded me of rent,,,pay the rent,
+N03,confirm2,2500,0,It reminded me of rent.,,,,
+N03,confirm2,3000,1,It reminded me of rent.,,,,
+N03,final_only,500,0,Remind me,,,,
+N03,final_only,1000,0,Remind me to pay the rent,pay the rent,,,
+N03,final_only,1500,0,Remind me to pay the rent,pay the rent,,,
+N03,final_only,2000,0,It reminded me of rent,,,,
+N03,final_only,2500,0,It reminded me of rent.,,,,
+N03,final_only,3000,1,It reminded me of rent.,,,,
+N04,eager,500,0,The office,,,,
+N04,eager,1000,0,The office closes,,,,
+N04,eager,1500,0,The office closes tomorrow,,,,
+N04,eager,2000,0,The office closes tomorrow at noon,,,,
+N04,eager,2500,0,The office closes tomorrow at noon.,,,,
+N04,eager,3000,1,The office closes tomorrow at noon.,,,,
+N04,confirm2,500,0,The office,,,,
+N04,confirm2,1000,0,The office closes,,,,
+N04,confirm2,1500,0,The office closes tomorrow,,,,
+N04,confirm2,2000,0,The office closes tomorrow at noon,,,,
+N04,confirm2,2500,0,The office closes tomorrow at noon.,,,,
+N04,confirm2,3000,1,The office closes tomorrow at noon.,,,,
+N04,final_only,500,0,The office,,,,
+N04,final_only,1000,0,The office closes,,,,
+N04,final_only,1500,0,The office closes tomorrow,,,,
+N04,final_only,2000,0,The office closes tomorrow at noon,,,,
+N04,final_only,2500,0,The office closes tomorrow at noon.,,,,
+N04,final_only,3000,1,The office closes tomorrow at noon.,,,,
+N05,eager,500,0,I have,,,,
+N05,eager,1000,0,I have to mail the letter,mail the letter,,mail the letter,
+N05,eager,1500,0,I had to mail the letter,,,,
+N05,eager,2000,0,I had to mail the letter yesterday,,,,
+N05,eager,2500,0,I had to mail the letter yesterday.,,,,
+N05,eager,3000,1,I had to mail the letter yesterday.,,,,
+N05,confirm2,500,0,I have,,,,
+N05,confirm2,1000,0,I have to mail the letter,mail the letter,,,
+N05,confirm2,1500,0,I had to mail the letter,,,,
+N05,confirm2,2000,0,I had to mail the letter yesterday,,,,
+N05,confirm2,2500,0,I had to mail the letter yesterday.,,,,
+N05,confirm2,3000,1,I had to mail the letter yesterday.,,,,
+N05,final_only,500,0,I have,,,,
+N05,final_only,1000,0,I have to mail the letter,mail the letter,,,
+N05,final_only,1500,0,I had to mail the letter,,,,
+N05,final_only,2000,0,I had to mail the letter yesterday,,,,
+N05,final_only,2500,0,I had to mail the letter yesterday.,,,,
+N05,final_only,3000,1,I had to mail the letter yesterday.,,,,
+N06,eager,500,0,I do,,,,
+N06,eager,1000,0,I do not,,,,
+N06,eager,1500,0,I do not need to,,,,
+N06,eager,2000,0,I do not need to call,,,,
+N06,eager,2500,0,I do not need to call Dan tomorrow,,,,
+N06,eager,3000,1,I do not need to call Dan tomorrow.,,,,
+N06,confirm2,500,0,I do,,,,
+N06,confirm2,1000,0,I do not,,,,
+N06,confirm2,1500,0,I do not need to,,,,
+N06,confirm2,2000,0,I do not need to call,,,,
+N06,confirm2,2500,0,I do not need to call Dan tomorrow,,,,
+N06,confirm2,3000,1,I do not need to call Dan tomorrow.,,,,
+N06,final_only,500,0,I do,,,,
+N06,final_only,1000,0,I do not,,,,
+N06,final_only,1500,0,I do not need to,,,,
+N06,final_only,2000,0,I do not need to call,,,,
+N06,final_only,2500,0,I do not need to call Dan tomorrow,,,,
+N06,final_only,3000,1,I do not need to call Dan tomorrow.,,,,
+E01,eager,500,0,remind me to,,,,
+E01,eager,1000,0,remind me to call Irina,call irina,,call irina,
+E01,eager,1500,0,remind me to call Irina tomorrow,call irina,2026-12-19,call irina,2026-12-19
+E01,eager,2000,0,remind me to call Irina tomorrow.,call irina,2026-12-19,call irina,2026-12-19
+E01,eager,2500,0,remind me to call Irene tomorrow.,call irene,2026-12-19,call irene,2026-12-19
+E01,eager,3000,1,remind me to call Irene tomorrow.,call irene,2026-12-19,call irene,2026-12-19
+E01,confirm2,500,0,remind me to,,,,
+E01,confirm2,1000,0,remind me to call Irina,call irina,,,
+E01,confirm2,1500,0,remind me to call Irina tomorrow,call irina,2026-12-19,,
+E01,confirm2,2000,0,remind me to call Irina tomorrow.,call irina,2026-12-19,call irina,2026-12-19
+E01,confirm2,2500,0,remind me to call Irene tomorrow.,call irene,2026-12-19,call irina,2026-12-19
+E01,confirm2,3000,1,remind me to call Irene tomorrow.,call irene,2026-12-19,call irene,2026-12-19
+E01,final_only,500,0,remind me to,,,,
+E01,final_only,1000,0,remind me to call Irina,call irina,,,
+E01,final_only,1500,0,remind me to call Irina tomorrow,call irina,2026-12-19,,
+E01,final_only,2000,0,remind me to call Irina tomorrow.,call irina,2026-12-19,,
+E01,final_only,2500,0,remind me to call Irene tomorrow.,call irene,2026-12-19,,
+E01,final_only,3000,1,remind me to call Irene tomorrow.,call irene,2026-12-19,call irene,2026-12-19
+E02,eager,500,0,I need to,,,,
+E02,eager,1000,0,I need to collect,collect,,collect,
+E02,eager,1500,0,I need to collect the badge by Monday,collect the badge,2026-12-21,collect the badge,2026-12-21
+E02,eager,2000,0,I need to collect the bag by Monday,collect the bag,2026-12-21,collect the bag,2026-12-21
+E02,eager,2500,0,I need to collect the bag by Monday.,collect the bag,2026-12-21,collect the bag,2026-12-21
+E02,eager,3000,1,I need to collect the bag by Monday.,collect the bag,2026-12-21,collect the bag,2026-12-21
+E02,confirm2,500,0,I need to,,,,
+E02,confirm2,1000,0,I need to collect,collect,,,
+E02,confirm2,1500,0,I need to collect the badge by Monday,collect the badge,2026-12-21,,
+E02,confirm2,2000,0,I need to collect the bag by Monday,collect the bag,2026-12-21,,
+E02,confirm2,2500,0,I need to collect the bag by Monday.,collect the bag,2026-12-21,collect the bag,2026-12-21
+E02,confirm2,3000,1,I need to collect the bag by Monday.,collect the bag,2026-12-21,collect the bag,2026-12-21
+E02,final_only,500,0,I need to,,,,
+E02,final_only,1000,0,I need to collect,collect,,,
+E02,final_only,1500,0,I need to collect the badge by Monday,collect the badge,2026-12-21,,
+E02,final_only,2000,0,I need to collect the bag by Monday,collect the bag,2026-12-21,,
+E02,final_only,2500,0,I need to collect the bag by Monday.,collect the bag,2026-12-21,,
+E02,final_only,3000,1,I need to collect the bag by Monday.,collect the bag,2026-12-21,collect the bag,2026-12-21
+E03,eager,500,0,Send,,,,
+E03,eager,1000,0,Send the,,,,
+E03,eager,1500,0,Send the abstract,,,,
+E03,eager,2000,0,Send the abstract tomorrow,,,,
+E03,eager,2500,0,Send the abstract tomorrow.,,,,
+E03,eager,3000,1,Send the abstract tomorrow.,,,,
+E03,confirm2,500,0,Send,,,,
+E03,confirm2,1000,0,Send the,,,,
+E03,confirm2,1500,0,Send the abstract,,,,
+E03,confirm2,2000,0,Send the abstract tomorrow,,,,
+E03,confirm2,2500,0,Send the abstract tomorrow.,,,,
+E03,confirm2,3000,1,Send the abstract tomorrow.,,,,
+E03,final_only,500,0,Send,,,,
+E03,final_only,1000,0,Send the,,,,
+E03,final_only,1500,0,Send the abstract,,,,
+E03,final_only,2000,0,Send the abstract tomorrow,,,,
+E03,final_only,2500,0,Send the abstract tomorrow.,,,,
+E03,final_only,3000,1,Send the abstract tomorrow.,,,,
+E04,eager,500,0,I have to,,,,
+E04,eager,1000,0,I have to buy,buy,,buy,
+E04,eager,1500,0,I have to buy the tickets within,buy the tickets within,,buy the tickets within,
+E04,eager,2000,0,I have to buy the tickets within nine,buy the tickets within nine,,buy the tickets within nine,
+E04,eager,2500,0,I have to buy the tickets within nine days,buy the tickets within nine days,,buy the tickets within nine days,
+E04,eager,3000,1,I have to buy the tickets within nine days.,buy the tickets within nine days,,buy the tickets within nine days,
+E04,confirm2,500,0,I have to,,,,
+E04,confirm2,1000,0,I have to buy,buy,,,
+E04,confirm2,1500,0,I have to buy the tickets within,buy the tickets within,,,
+E04,confirm2,2000,0,I have to buy the tickets within nine,buy the tickets within nine,,,
+E04,confirm2,2500,0,I have to buy the tickets within nine days,buy the tickets within nine days,,,
+E04,confirm2,3000,1,I have to buy the tickets within nine days.,buy the tickets within nine days,,buy the tickets within nine days,
+E04,final_only,500,0,I have to,,,,
+E04,final_only,1000,0,I have to buy,buy,,,
+E04,final_only,1500,0,I have to buy the tickets within,buy the tickets within,,,
+E04,final_only,2000,0,I have to buy the tickets within nine,buy the tickets within nine,,,
+E04,final_only,2500,0,I have to buy the tickets within nine days,buy the tickets within nine days,,,
+E04,final_only,3000,1,I have to buy the tickets within nine days.,buy the tickets within nine days,,buy the tickets within nine days,
+E05,eager,500,0,I need to,,,,
+E05,eager,1000,0,I need to return the book,return the book,,return the book,
+E05,eager,1500,0,I need to return the book tomorrow,return the book,2026-12-19,return the book,2026-12-19
+E05,eager,2000,0,I need to return the book tomorrow.,return the book,2026-12-19,return the book,2026-12-19
+E05,eager,2500,0,I need to return the book today,return the book,2026-12-18,return the book,2026-12-18
+E05,eager,3000,1,I need to return the book today.,return the book,2026-12-18,return the book,2026-12-18
+E05,confirm2,500,0,I need to,,,,
+E05,confirm2,1000,0,I need to return the book,return the book,,,
+E05,confirm2,1500,0,I need to return the book tomorrow,return the book,2026-12-19,,
+E05,confirm2,2000,0,I need to return the book tomorrow.,return the book,2026-12-19,return the book,2026-12-19
+E05,confirm2,2500,0,I need to return the book today,return the book,2026-12-18,return the book,2026-12-19
+E05,confirm2,3000,1,I need to return the book today.,return the book,2026-12-18,return the book,2026-12-18
+E05,final_only,500,0,I need to,,,,
+E05,final_only,1000,0,I need to return the book,return the book,,,
+E05,final_only,1500,0,I need to return the book tomorrow,return the book,2026-12-19,,
+E05,final_only,2000,0,I need to return the book tomorrow.,return the book,2026-12-19,,
+E05,final_only,2500,0,I need to return the book today,return the book,2026-12-18,,
+E05,final_only,3000,1,I need to return the book today.,return the book,2026-12-18,return the book,2026-12-18
+E06,eager,500,0,Take a,,,,
+E06,eager,1000,0,Take a note,,,,
+E06,eager,1500,0,I need to mail,mail,,mail,
+E06,eager,2000,0,I need to mail this today,mail this,2026-12-18,mail this,2026-12-18
+E06,eager,2500,0,I need to mail this today.,mail this,2026-12-18,mail this,2026-12-18
+E06,eager,3000,1,I need to mail this today.,mail this,2026-12-18,mail this,2026-12-18
+E06,confirm2,500,0,Take a,,,,
+E06,confirm2,1000,0,Take a note,,,,
+E06,confirm2,1500,0,I need to mail,mail,,,
+E06,confirm2,2000,0,I need to mail this today,mail this,2026-12-18,,
+E06,confirm2,2500,0,I need to mail this today.,mail this,2026-12-18,mail this,2026-12-18
+E06,confirm2,3000,1,I need to mail this today.,mail this,2026-12-18,mail this,2026-12-18
+E06,final_only,500,0,Take a,,,,
+E06,final_only,1000,0,Take a note,,,,
+E06,final_only,1500,0,I need to mail,mail,,,
+E06,final_only,2000,0,I need to mail this today,mail this,2026-12-18,,
+E06,final_only,2500,0,I need to mail this today.,mail this,2026-12-18,,
+E06,final_only,3000,1,I need to mail this today.,mail this,2026-12-18,mail this,2026-12-18
